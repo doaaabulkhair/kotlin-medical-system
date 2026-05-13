@@ -217,7 +217,7 @@ android:layout_height="match_parent">
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="15dp"
-            android:background="#083C65"
+            android:background="#3F51B5"
             android:text="Sign Up"
             android:textColor="@color/white" />
 

@@ -155,7 +155,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="25dp"
             android:layout_gravity="center"
-            android:background="#083C65"
+            android:background="#3F51B5"
             android:text="Sign Up"
             android:textColor="@color/white" />
 <LinearLayout

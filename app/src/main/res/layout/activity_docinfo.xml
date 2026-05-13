@@ -20,7 +20,7 @@
             android:id="@+id/appBarLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/purple_700"
+            android:background="@color/blue"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
@@ -76,7 +76,8 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:background="@drawable/backg"
+
+                        android:background="@color/blue"
                         android:orientation="vertical">
 
                         <!-- هنا باقي العناصر -->
@@ -101,7 +102,7 @@
                             android:background="@drawable/backgrounddoctor"
                             android:fontFamily="@font/cairo_black"
                             android:text=" Dr.Esraa "
-                            android:textColor="#005fff"
+                            android:textColor="#1D1D9C"
                             android:textSize="20dp" />
 
                         <TextView
@@ -133,7 +134,7 @@
                                 android:background="@drawable/backgrounddoctor"
                                 android:fontFamily="@font/cairo_black"
                                 android:text="price"
-                                android:textColor="#005fff" />
+                                android:textColor="#4444AA" />
 
 
                             <Button
@@ -145,7 +146,7 @@
                                 android:background="@drawable/backgrounddoctor"
                                 android:fontFamily="@font/cairo_black"
                                 android:text="Appoinment"
-                                android:textColor="#005fff" />
+                                android:textColor="#275197" />
 
 
                         </LinearLayout>

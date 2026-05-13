@@ -3,12 +3,9 @@
 
 
     <corners
-
-        android:bottomLeftRadius="20dp"
-        android:bottomRightRadius="20dp"
-       />
+        android:radius="30dp"/>
 
     <solid
-        android:color="#00affe"/>
+        android:color="#393BBC"/>
 
 </shape>
